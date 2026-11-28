@@ -17,3 +17,6 @@ lake/
 dashboard/index.html
 dashboard/fragment.html
 dashboard/data.json
+
+**.md
+!README.md
